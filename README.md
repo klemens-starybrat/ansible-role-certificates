@@ -58,7 +58,7 @@ Including an example of how to use your role (for instance, with variables passe
 ```yaml
 - hosts: servers
   roles:
-    - klemens-st.certificates
+    - klemens-starybrat.certificates
 
   vars:
     certificates_install_ca: true
