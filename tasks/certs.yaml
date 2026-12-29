@@ -15,4 +15,6 @@
     owner: root
     group: root
     mode: "0600"
+  # Otherwise --diff prints the private key.
+  diff: false
   loop: "{{ certificates_certs }}"
